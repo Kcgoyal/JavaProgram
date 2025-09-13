@@ -1,0 +1,11 @@
+Array:
+Find the maximum and minimum elements in an array.
+Reverse an array.
+Find the sum of elements in an array.
+
+String Manipulation:
+Reverse a string.
+Check if a string is a palindrome.
+Find the longest common prefix among an array of strings.
+Implement string matching algorithms: brute force, KMP, Rabin-Karp.
+Count the occurrences of a character in a string.
